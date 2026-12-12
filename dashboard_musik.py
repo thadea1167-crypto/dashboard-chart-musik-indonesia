@@ -43,8 +43,6 @@ df_2026_100['Kategori'] = df_2026_100['Artis'].apply(tentukan_kategori)
 # Menggabungkan kedua df
 df_mix = pd.concat([df_2006, df_2026_100], ignore_index=True)
 
-df_mix.groupby(['Tahun', 'Kategori']).size
-
 # Mengubah hasil groupy menjadi DataFrame rapi
 df_lokal_barat = df_mix.groupby(['Tahun','Kategori']).size().reset_index(name='Jumlah')
 
