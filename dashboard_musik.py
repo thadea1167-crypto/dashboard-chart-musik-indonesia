@@ -158,6 +158,9 @@ with kol1:
 with kol2:
     st.plotly_chart(fig_genre, use_container_width=True)
     
+# Disclaimer
+st.caption("*Untuk yang 2006 tidak 100% akurat akibat sukarnya data dari tahun 2006")
+    
 # Menyaring kolom Genre 
 st.divider()
 st.subheader("Eksplorasi Daftar Lagu")
